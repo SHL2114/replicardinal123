@@ -1,0 +1,1 @@
+Udpak i hjemmesidens rod. Behold style.css, script.js, project-page.css og alle assets. Opdateringen er baseret paa lokale tidligere versioner, ikke live GitHub. Tag backup af nyere lokale HTML-aendringer. Test mobil og desktop efter upload.
